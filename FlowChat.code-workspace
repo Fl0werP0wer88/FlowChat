@@ -267,7 +267,10 @@
                                 {
                                     "label":  "build-reactclient",
                                     "type":  "process",
-                                    "command":  "npm.cmd",
+                                    "command":  "npm",
+                                    "windows":  {
+                                                    "command":  "npm.cmd"
+                                                },
                                     "args":  [
                                                  "run",
                                                  "build"
@@ -287,7 +290,10 @@
                                 {
                                     "label":  "build-reactclientv2",
                                     "type":  "process",
-                                    "command":  "npm.cmd",
+                                    "command":  "npm",
+                                    "windows":  {
+                                                    "command":  "npm.cmd"
+                                                },
                                     "args":  [
                                                  "run",
                                                  "build"

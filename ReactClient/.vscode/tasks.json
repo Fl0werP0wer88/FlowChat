@@ -4,7 +4,10 @@
     {
       "label": "dev: ReactClient",
       "type": "process",
-      "command": "npm.cmd",
+      "command": "npm",
+      "windows": {
+        "command": "npm.cmd"
+      },
       "args": [
         "run",
         "dev"
