@@ -7,6 +7,7 @@
       "request": "launch",
       "preLaunchTask": "dev: ReactClientV2",
       "url": "http://127.0.0.1:5173",
+      "userDataDir": "${workspaceFolder}/../.codex/temp/reactclientv2-chrome-profile",
       "webRoot": "${workspaceFolder}",
       "skipFiles": ["${workspaceFolder}/node_modules/**/*.js", "<node_internals>/**"],
       "presentation": {
@@ -19,6 +20,7 @@
       "type": "pwa-chrome",
       "request": "launch",
       "url": "http://127.0.0.1:5173",
+      "userDataDir": "${workspaceFolder}/../.codex/temp/reactclientv2-chrome-profile",
       "webRoot": "${workspaceFolder}",
       "skipFiles": ["${workspaceFolder}/node_modules/**/*.js", "<node_internals>/**"],
       "presentation": {
